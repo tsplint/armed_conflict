@@ -1,6 +1,7 @@
 README for armed_conflict repository for CHL5233 course work. 
 This repository contains files to reproduce the analysis from the armed conflict paper. 
 
+- November 30th: Bootstrap difference in medians for armed conflict in 2017 table was added.
 - November 16th: Multiple imputations analyses completed and table comparing MI vs complete case regressions was saved under outputs. 
 - November 2nd: Created Table01 and Figure01. Scripts added to the scripts folder and tables/figure added to the outputs folder. 
 - October 26th: Updated final_data csv and added Codex generated script and csv. Exloratory data analysis (EDA) was conducted and a qmd file explaining findings was added under reports. 
